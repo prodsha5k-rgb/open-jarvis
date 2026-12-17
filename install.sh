@@ -21,7 +21,7 @@ main() {
 
   echo "1/3  Getting the assistant..."
   curl -fsSL "$BASE/assistant.tar.gz" -o "$TMP/a.tgz" || die "Couldn't download it. Check your internet and try again."
-  echo "8bdcec920080db5c5a07d35631e6e24f5783b15991d9cba2bdb2d394cac355bc  $TMP/a.tgz" | shasum -a 256 -c - >/dev/null 2>&1 || die "The download was damaged or changed. Nothing was installed. Try again."
+  echo "50ebc8ab3904d54139c69f92a5f9dc740c538de6962b6743954f5a4545b6faea  $TMP/a.tgz" | shasum -a 256 -c - >/dev/null 2>&1 || die "The download was damaged or changed. Nothing was installed. Try again."
   mkdir "$TMP/kit"; tar -xzf "$TMP/a.tgz" -C "$TMP/kit"
   rm -rf "$DIR/kit"; mv "$TMP/kit" "$DIR/kit"
   echo "$BASE" > "$DIR/source"

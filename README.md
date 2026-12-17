@@ -60,4 +60,6 @@ Type these in a new Terminal window:
 - If you connect an Obsidian vault, it can search all the notes in it, and what it reads can go to those AI services too.
 - It asks before doing things like changing files or opening apps.
 
-Open-source parts are listed in [LICENSES.txt](LICENSES.txt).
+## Licence
+
+[MIT](LICENSE): use it, change it and share it, as long as you keep the licence note. The open-source parts it uses are listed in [LICENSES.txt](LICENSES.txt).
