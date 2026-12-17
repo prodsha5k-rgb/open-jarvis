@@ -16,7 +16,8 @@ It takes a few minutes. You'll be asked for:
 2. Female, male or neither
 3. What you mainly want it to do
 4. Its personality, in your words or from a list
-5. Your API keys. You need at least one, and all three work best:
+5. Where to keep its notes: a normal folder, or your Obsidian vault if you use [Obsidian](https://obsidian.md) (optional)
+6. Your API keys. You need at least one, and all three work best:
    - [Groq](https://console.groq.com/keys)
    - [NVIDIA](https://build.nvidia.com/settings/api-keys)
    - [Google](https://aistudio.google.com/apikey)
@@ -36,6 +37,7 @@ Type these in a new Terminal window:
 | --- | --- |
 | `assistant setup` | Change the name, roles, personality or voice |
 | `assistant keys` | Change or add API keys |
+| `assistant obsidian` | Connect an Obsidian vault, or go back to a normal folder |
 | `assistant update` | Get the newest version |
 | `assistant uninstall` | Remove it |
 
@@ -43,6 +45,7 @@ Type these in a new Terminal window:
 
 - Your keys, memories and settings stay on your Mac, in `~/.assistant`.
 - What you say and type goes to the AI services whose keys you add, so they can answer. With a Groq key, your voice goes to Groq to be turned into text.
+- If you connect an Obsidian vault, it can search all the notes in it, and what it reads can go to those AI services too.
 - It asks before doing things like changing files or opening apps.
 
 Open-source parts are listed in [LICENSES.txt](LICENSES.txt).
