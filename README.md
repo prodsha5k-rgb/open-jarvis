@@ -29,6 +29,16 @@ When your Mac asks about the microphone, click **Allow**.
 - macOS 13 or newer. So far it has only been tested on an Apple chip Mac.
 - About 2 GB of free space
 
+## Change anything
+
+This is an early version, so you'll probably find bugs. You can open all of its code and fix or change what you like, by yourself or with an AI coding assistant like Claude Code:
+
+1. Run `assistant code`. It makes a folder with all the source code and a guide for your AI.
+2. Ask your AI for what you want, like "fix this bug" or "add a focus timer".
+3. Run `assistant apply`. Your changes are checked first, and if something is broken, the working version keeps running.
+
+Changed your mind? `assistant undo` goes back one version. Updates keep your changes.
+
 ## Later on
 
 Type these in a new Terminal window:
@@ -39,6 +49,8 @@ Type these in a new Terminal window:
 | `assistant keys` | Change or add API keys |
 | `assistant obsidian` | Connect an Obsidian vault, or go back to a normal folder |
 | `assistant update` | Get the newest version |
+| `assistant code` | Open the source code to change it |
+| `assistant log` | Show recent problems |
 | `assistant uninstall` | Remove it |
 
 ## Your privacy
