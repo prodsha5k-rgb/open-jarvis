@@ -1,0 +1,6 @@
+Open-source parts this assistant downloads or includes:
+- Kokoro voice model and kokoro-onnx (Apache 2.0 / MIT)
+- Vosk and its small English model (Apache 2.0)
+- WeSpeaker voxceleb_resnet34_LM, optional voice recognition of you (CC BY 4.0)
+- three.js, React (MIT); FastAPI, uvicorn, httpx and other Python packages (see each package)
+- The instant-command idea comes from OpenUltron (Apache 2.0)
